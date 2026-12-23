@@ -31,9 +31,8 @@ remote when it is configured locally.
   presence probe is suspended while MSC is active. The USB link itself is
   Full-Speed only, so ~1 MB/s is the ceiling.
 - `tools/serial-monitor.ps1` defaults to `COM6` at `9600` baud because the
-  current source calls `Serial.begin(9600)`. `platformio.ini` still declares
-  `monitor_speed=115200`; keep this discrepancy explicit until authoritative
-  source or device testing resolves it.
+  source calls `Serial.begin(9600)`; `platformio.ini` sets the matching
+  `monitor_speed = 9600`.
 
 ## Change and verification rules
 
